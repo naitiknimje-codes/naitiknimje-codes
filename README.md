@@ -1,7 +1,7 @@
 # 💫 Hi 👋, I'm Naitik Nimje
-**A passionate Computer Engineer || Building practical projects || Currently learning**
+**A passionate Computer Engineer || Currently learning**
 
-Email Me 👉 ✉️ **naitiknimje24@gmail.com** 
+Email Me 👉 ✉️ **naitiknimje27@gmail.com** 
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/naitiknimje) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:naitiknimje24@gmail.com) 
